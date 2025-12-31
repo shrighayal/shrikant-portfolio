@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Shrikant Ghayal | DevOps Engineer Portfolio</title>
+<meta name="description" content="B.Tech CSE Graduate | Aspiring DevOps Engineer | AWS, Docker, Kubernetes, CI/CD, Linux" />
+
+<style>
+:root {
+  --bg:#020617;
+  --text:#e5e7eb;
+  --muted:#94a3b8;
+  --card:rgba(255,255,255,0.06);
+  --accent:#38bdf8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+}
+
+#toggle{display:none}
+#toggle:checked~.page{
+  --bg:#f8fafc;
+  --text:#020617;
+  --card:#ffffff;
+  --muted:#475569;
+}
+
+.switch{
+  position:fixed;
+  top:18px;
+  right:18px;
+  padding:10px 14px;
+  border-radius:30px;
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.2);
+  cursor:pointer;
+  z-index:99;
+}
+
+/* animations */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:none}
+}
+
+/* hero */
+.hero{
+  text-align:center;
+  padding:120px 20px;
+  background:radial-gradient(circle at top,#1e293b,transparent);
+  animation:fadeUp 1.2s ease forwards;
+}
+
+.hero h1{font-size:3.2rem}
+.hero h2{color:var(--accent);margin-top:10px;font-weight:500}
+.hero p{max-width:760px;margin:22px auto;color:var(--muted)}
+
+.buttons a{
+  display:inline-block;
+  margin:10px;
+  padding:14px 30px;
+  border-radius:30px;
+  border:1px solid var(--accent);
+  text-decoration:none;
+  color:var(--text);
+  transition:.3s;
+}
+
+.buttons a.primary{
+  background:var(--accent);
+  color:#020617;
+}
+
+.buttons a:hover{transform:translateY(-4px)}
+
+/* sections */
+.section{
+  max-width:1100px;
+  margin:90px auto;
+  padding:0 20px;
+  animation:fadeUp 1s ease forwards;
+}
+
+.section h3{
+  font-size:2.2rem;
+  margin-bottom:20px;
+}
+
+.section h3::after{
+  content:"";
+  width:70px;
+  height:4px;
+  background:var(--accent);
+  display:block;
+  margin-top:8px;
+}
+
+/* cards */
+.card{
+  background:var(--card);
+  padding:28px;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.1);
+  margin-bottom:28px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 25px 45px rgba(0,0,0,.45);
+}
+
+.card h4{color:var(--accent);margin-bottom:10px}
+.stack{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+/* about grid */
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* skills */
+.skills span{
+  display:inline-block;
+  margin:8px;
+  padding:10px 18px;
+  border-radius:20px;
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.1);
+  transition:.3s;
+}
+
+.skills span:hover{
+  background:var(--accent);
+  color:#020617;
+  transform:scale(1.08);
+}
+
+/* footer */
+footer{
+  text-align:center;
+  padding:45px 20px;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+
+footer a{
+  color:var(--accent);
+  margin:0 12px;
+  text-decoration:none;
+}
+
+/* responsive */
+@media(max-width:800px){
+  .about-grid{grid-template-columns:1fr}
+  .hero h1{font-size:2.5rem}
+}
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="toggle">
+<label for="toggle" class="switch">🌙 / ☀️</label>
+
+<div class="page">
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Hi, I’m Shrikant 👋</h1>
+  <h2>B.Tech CSE Graduate | Aspiring DevOps Engineer</h2>
+  <p>
+    I build, deploy, and automate cloud infrastructure and applications.
+    Strong interest in AWS, CI/CD pipelines, containers, and scalable systems.
+  </p>
+  <div class="buttons">
+    <a href="#projects" class="primary">View Projects</a>
+    <a href="mailto:shreehg71865@gmail.com">Contact Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+  <h3>About Me</h3>
+  <div class="about-grid">
+    <div class="card">
+      Computer Science graduate from <strong>SVERI’s College of Engineering, Pandharpur</strong>.
+      Actively building DevOps skills through hands-on projects and real deployments.
+    </div>
+    <div class="card">
+      My focus areas include cloud infrastructure, automation, Linux systems,
+      CI/CD pipelines, and container orchestration using Docker & Kubernetes.
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+  <h3>Skills</h3>
+  <div class="skills">
+    <span>AWS (EC2, VPC, IAM, EKS, RDS)</span>
+    <span>Docker</span>
+    <span>Kubernetes</span>
+    <span>Jenkins</span>
+    <span>GitHub Actions</span>
+    <span>Linux</span>
+    <span>Python</span>
+    <span>Shell Scripting</span>
+    <span>Ansible</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <h3>Projects</h3>
+
+  <div class="card">
+    <h4>AWS 3-Tier Architecture</h4>
+    <p>
+      Designed and implemented a scalable 3-tier architecture on AWS with
+      Load Balancer, Auto Scaling EC2 instances, and RDS in private subnet.
+    </p>
+    <p class="stack">AWS • EC2 • ALB • Auto Scaling • RDS • IAM • VPC</p>
+  </div>
+
+  <div class="card">
+    <h4>Flask Application Deployment on Kubernetes</h4>
+    <p>
+      Containerized and deployed a Flask application on AWS EKS.
+      Automated CI/CD pipelines using Jenkins and GitHub Actions.
+    </p>
+    <p class="stack">AWS • Docker • Kubernetes • Jenkins • GitHub Actions</p>
+  </div>
+
+  <div class="card">
+    <h4>InterPrep – AI Mock Interview Assistant</h4>
+    <p>
+      AI-powered interview preparation platform using NLP to analyze
+      answers and provide real-time feedback.
+    </p>
+    <p class="stack">Python • NLP • Machine Learning</p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section">
+  <h3>Learning Timeline</h3>
+  <div class="card">
+    <p><strong>2021–2025:</strong> B.Tech Computer Science (SVERI)</p>
+    <p><strong>2024:</strong> Linux, Git, Core CS</p>
+    <p><strong>2024:</strong> AWS, Docker, CI/CD</p>
+    <p><strong>2025:</strong> Kubernetes, EKS, DevOps Projects</p>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+  <h3>Certifications</h3>
+  <div class="card">
+    ✔ DevOps<br>
+    ✔ Oracle Certification
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section">
+  <h3>Education</h3>
+  <p>
+    <strong>B.Tech – Computer Science & Engineering</strong><br>
+    SVERI’s College of Engineering, Pandharpur (2025)
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="https://github.com/shrighayal" target="_blank">GitHub</a>
+  <a href="https://linkedin.com/in/shrikantghayal" target="_blank">LinkedIn</a>
+  <a href="mailto:shreehg71865@gmail.com">Email</a>
+</footer>
+
+</div>
+</body>
+</html>
